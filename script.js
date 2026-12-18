@@ -10,15 +10,15 @@ const PROFILE_LINKS = {
   projects: {
     equipnet: {
       repo: "https://github.com/hariramayyasamy-source/equipnet-india",
-      live: ""
+      live: "https://hariramayyasamy-source.github.io/equipnet-india/"
     },
     leaveflow: {
       repo: "https://github.com/hariramayyasamy-source/leaveflow",
-      live: ""
+      live: "https://hariramayyasamy-source.github.io/leaveflow/"
     },
     weather: {
       repo: "https://github.com/hariramayyasamy-source/weather-report",
-      live: ""
+      live: "https://hariramayyasamy-source.github.io/weather-report/"
     }
   }
 };
@@ -328,7 +328,8 @@ function renderProjectDetails(key) {
   `;
   $("#projectModalFoot").innerHTML = `
     <a class="btn btn-sm" href="${links.repo || `${PROFILE_LINKS.github}?tab=repositories`}" target="_blank" rel="noopener">GitHub ${links.repo ? "Repo" : "Profile"} ↗</a>
-    <button class="btn btn-sm p" type="button" id="switchToDemoBtn">Launch Live Demo ↗</button>
+    ${links.live ? `<a class="btn btn-sm" href="${links.live}" target="_blank" rel="noopener">Open Live Site ↗</a>` : ""}
+    <button class="btn btn-sm p" type="button" id="switchToDemoBtn">Interactive Preview ↗</button>
   `;
   $("#switchToDemoBtn").addEventListener("click", () => openProjectDemo(key));
   openModal("projectModal");
