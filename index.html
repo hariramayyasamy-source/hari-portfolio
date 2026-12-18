@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hari Ram — Fullstack Developer | Python, Flask &amp; MERN</title>
+  <meta name="description" content="Portfolio of Hari Ram, a Fullstack Web Developer building end-to-end web applications with React.js, Python &amp; Flask, MERN stack, PostgreSQL, and MongoDB.">
+  <meta property="og:title" content="Hari Ram — Fullstack Developer">
+  <meta property="og:description" content="Fullstack Developer specializing in React.js, Python, Flask, Node.js, PostgreSQL, and MongoDB.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232ee6c5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='28' fill='%2306251f'%3EHR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar (Faithful to Original Structure) -->
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#top"><b class="mono">HR</b>Hari Ram</a>
+      <div class="links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn p" href="mailto:hariramayyasamy@gmail.com">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-status-row">
+          <span class="tag mono"><span class="pulse-dot"></span>Available for Opportunities</span>
+          <button class="ai-pill mono" type="button" data-open-ai="pitch">✨ AI-Powered Portfolio</button>
+        </div>
+
+        <h1>Hari Ram</h1>
+        <div class="role-line">
+          <span class="role">Fullstack Developer</span>
+          <span class="role-divider">•</span>
+          <span class="typing-focus mono" id="typingFocus">Python &amp; Flask · MERN · PostgreSQL</span><span class="typing-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p>
+          I build end-to-end web applications using React.js, Python &amp; Flask, and the MERN stack,
+          with database integration using PostgreSQL and MongoDB.
+        </p>
+
+        <div class="row">
+          <a class="btn p" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Let’s Talk →</a>
+          <button class="btn" type="button" id="openResumeBtn">View Resume</button>
+          <button class="btn ai-btn" type="button" data-open-ai="chat">✨ Ask Hari AI</button>
+        </div>
+
+        <div class="social-row">
+          <a class="social-link" href="https://github.com/hariramayyasamy-source" target="_blank" rel="noopener noreferrer" data-social="github" aria-label="GitHub Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.36 1.12 2.93.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.4 9.4 0 0 1 12 6.8c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.23 10.23 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/hari-ram-k-a-86857a1b6" target="_blank" rel="noopener noreferrer" data-social="linkedin" aria-label="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="social-link" href="mailto:hariramayyasamy@gmail.com">
+            <span>📧 hariramayyasamy@gmail.com</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pic">
+        <img src="assets/hari-portrait.jpg" alt="Hari Ram portrait">
+        <div class="badge">
+          <small class="mono">Python + MERN</small>
+          <strong>Full Stack Developer</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 01 / ABOUT ME -->
+  <section id="about">
+    <div class="wrap">
+      <div class="tag mono">01 / About Me</div>
+      <h2>Who I <em>Am</em></h2>
+
+      <div class="grid g2 reveal">
+        <div class="card about-copy">
+          <p>
+            A Full Stack Web Developer with skills in Python-based development and the MERN stack.
+            I work with frontend technologies, backend APIs, and relational and NoSQL databases to
+            build responsive, data-driven web applications.
+          </p>
+          <p>
+            I consistently develop my skills in frontend and backend development, database integration,
+            and REST API development, using Python, Flask, PostgreSQL, React.js, JavaScript, HTML and CSS.
+          </p>
+          <p>
+            My MERN stack skills include MongoDB, Express.js, React.js, and Node.js for building
+            JavaScript-based full-stack applications, along with REST API development, authentication,
+            and version control using Git, GitHub and Postman.
+          </p>
+          <p>
+            I focus on writing maintainable code, understanding client-server communication, and
+            connecting frontend interfaces with backend services and databases.
+          </p>
+          <button class="btn btn-sm ai-btn" type="button" data-open-ai="pitch">✨ Get 30s AI Recruiter Summary</button>
+        </div>
+
+        <div>
+          <div class="card profile-box">
+            <h3 class="mono">Technical Profile</h3>
+            <div class="kv mono">
+              <div class="kv-row">
+                <span class="kv-label">Role</span>
+                Full Stack Web Developer
+              </div>
+              <div class="kv-row">
+                <span class="kv-label">Stack 1</span>
+                Python, Flask, React.js, PostgreSQL
+              </div>
+              <div class="kv-row">
+                <span class="kv-label">Stack 2</span>
+                MongoDB, Express.js, React.js, Node.js
+              </div>
+              <div class="kv-row">
+                <span class="kv-label">Tools</span>
+                Git, GitHub, Postman, Vite
+              </div>
+            </div>
+          </div>
+
+          <div class="traits-grid">
+            <div class="trait-card">⚡ Fast Learner</div>
+            <div class="trait-card">🔧 Problem Solver</div>
+            <div class="trait-card">🤝 Team Player</div>
+            <div class="trait-card">📐 Detail-Oriented</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / SELECTED WORK -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag mono">02 / Selected Work</div>
+          <h2>My <em>Projects</em></h2>
+        </div>
+        <button class="btn" type="button" id="allProjectsBtn">All Projects →</button>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Project stack filter">
+        <button class="filter-btn active" type="button" data-filter="all">All (3)</button>
+        <button class="filter-btn" type="button" data-filter="python">Python + Flask</button>
+        <button class="filter-btn" type="button" data-filter="mern">MERN / Node</button>
+        <button class="filter-btn" type="button" data-filter="react">React.js</button>
+      </div>
+
+      <div class="grid g3 reveal" id="projectsGrid">
+        <!-- Project 01 -->
+        <article class="card interactive project-card" data-tags="all python react postgres flask">
+          <div>
+            <div class="project-top">
+              <span class="num mono">01</span>
+              <span class="status-badge mono">Done</span>
+            </div>
+            <h3>EquipNet India</h3>
+            <p>
+              <b>Solution:</b> Built a full-stack equipment management platform using a Flask API and
+              PostgreSQL backend to manage 500+ daily CRUD operations.
+            </p>
+            <p>
+              <b>Impact:</b> Optimized React state management, resulting in a 20% boost in UI rendering
+              speed and a significant reduction in dispatch latency through indexed SQL queries.
+            </p>
+            <div class="chips">
+              <span class="chip">React.js</span>
+              <span class="chip">Flask</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">REST API</span>
+              <span class="chip">SQL Indexing</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn btn-sm p" type="button" data-demo="equipnet">Live Demo ↗</button>
+            <button class="btn btn-sm" type="button" data-details="equipnet">Architecture &amp; Links</button>
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="card interactive project-card" data-tags="all mern react node postgres">
+          <div>
+            <div class="project-top">
+              <span class="num mono">02</span>
+              <span class="status-badge mono">Done</span>
+            </div>
+            <h3>LeaveFlow</h3>
+            <p>
+              <b>Solution:</b> Developed a full-stack leave management application using React, Node.js,
+              Express.js, and PostgreSQL, featuring role-based authentication for employees and managers,
+              leave balance tracking, and approval workflows.
+            </p>
+            <p>
+              <b>Impact:</b> Streamlined leave request processing with real-time status updates, leave
+              cancellation, and manager approval/rejection workflows with comments.
+            </p>
+            <div class="chips">
+              <span class="chip">React.js</span>
+              <span class="chip">Node.js</span>
+              <span class="chip">Express.js</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">REST API</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn btn-sm p" type="button" data-demo="leaveflow">Live Demo ↗</button>
+            <button class="btn btn-sm" type="button" data-details="leaveflow">Architecture &amp; Links</button>
+          </div>
+        </article>
+
+        <!-- Project 03 -->
+        <article class="card interactive project-card" data-tags="all python react flask frontend">
+          <div>
+            <div class="project-top">
+              <span class="num mono">03</span>
+              <span class="status-badge mono">Done</span>
+            </div>
+            <h3>Weather-Report</h3>
+            <p>
+              <b>Solution:</b> Developed a responsive dashboard using React and Flask to securely manage
+              API keys and handle asynchronous data streams from OpenWeatherMap.
+            </p>
+            <p>
+              <b>Impact:</b> Achieved a 100% Mobile Responsiveness score using CSS Media Queries and
+              implemented error boundaries for a seamless user experience.
+            </p>
+            <div class="chips">
+              <span class="chip">React.js</span>
+              <span class="chip">Flask</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <button class="btn btn-sm p" type="button" data-demo="weather">Live Demo ↗</button>
+            <button class="btn btn-sm" type="button" data-details="weather">Architecture &amp; Links</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / TECHNICAL STACK -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="tag mono">03 / Technical Stack</div>
+          <h2>My <em>Skills</em></h2>
+        </div>
+        <button class="btn btn-sm ai-btn" type="button" data-open-ai="match">✨ AI Job-Role Match</button>
+      </div>
+
+      <div class="grid g4-skills reveal">
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5"></div>
+          <div class="skill-meta"><strong>HTML5</strong><span>Semantic Markup</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3"></div>
+          <div class="skill-meta"><strong>CSS3</strong><span>Responsive UI</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript"></div>
+          <div class="skill-meta"><strong>JavaScript</strong><span>ES6+ &amp; Async</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React.js"></div>
+          <div class="skill-meta"><strong>React.js</strong><span>SPA &amp; Hooks</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js"></div>
+          <div class="skill-meta"><strong>Node.js</strong><span>Backend Runtime</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" alt="Express.js"></div>
+          <div class="skill-meta"><strong>Express.js</strong><span>API Routing</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="MongoDB"></div>
+          <div class="skill-meta"><strong>MongoDB</strong><span>NoSQL Database</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python"></div>
+          <div class="skill-meta"><strong>Python</strong><span>Backend Logic</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="Flask"></div>
+          <div class="skill-meta"><strong>Flask</strong><span>Python APIs</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"></div>
+          <div class="skill-meta"><strong>PostgreSQL</strong><span>Relational DB</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+              <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"></path>
+              <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path>
+            </svg>
+          </div>
+          <div class="skill-meta"><strong>SQL</strong><span>Indexed Queries</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2" aria-hidden="true">
+              <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path>
+            </svg>
+          </div>
+          <div class="skill-meta"><strong>REST API</strong><span>Auth &amp; CRUD</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" alt="Vite"></div>
+          <div class="skill-meta"><strong>Vite</strong><span>Fast Bundling</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git"></div>
+          <div class="skill-meta"><strong>Git</strong><span>Version Control</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub"></div>
+          <div class="skill-meta"><strong>GitHub</strong><span>Code Reviews</span></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" alt="Postman"></div>
+          <div class="skill-meta"><strong>Postman</strong><span>API Testing</span></div>
+        </div>
+      </div>
+
+      <div class="ticker-wrap" aria-label="Technical stack marquee">
+        <div class="ticker-track mono">
+          <span>Python • Flask • React.js • PostgreSQL • MongoDB • Express.js • Node.js • REST API • JavaScript • HTML5 • CSS3 • SQL • Vite • Git • GitHub • Postman •</span>
+          <span aria-hidden="true">Python • Flask • React.js • PostgreSQL • MongoDB • Express.js • Node.js • REST API • JavaScript • HTML5 • CSS3 • SQL • Vite • Git • GitHub • Postman •</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / ACHIEVEMENTS -->
+  <section id="certificates">
+    <div class="wrap">
+      <div class="tag mono">04 / Achievements</div>
+      <h2>My <em>Certificates</em></h2>
+
+      <div class="cert-showcase reveal">
+        <article class="card interactive">
+          <div class="exp-head">
+            <span class="year-tag mono">2026</span>
+            <span class="status-badge mono">Verified</span>
+          </div>
+          <h3>🏅 Full Stack Development</h3>
+          <p><b>R Tech Software Solutions</b></p>
+          <p>
+            Completed certified training covering full-stack architecture, React.js frontend development,
+            Python &amp; Flask REST APIs, relational PostgreSQL schema design, and deployment workflows.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3 class="mono" style="font-size:13px; color:var(--accent); text-transform:uppercase; letter-spacing:0.1em;">Core Verified Competencies</h3>
+          <div class="chips" style="margin-top:12px;">
+            <span class="chip">End-to-End Web Apps</span>
+            <span class="chip">Role-Based Auth</span>
+            <span class="chip">SQL Query Indexing</span>
+            <span class="chip">RESTful Architecture</span>
+            <span class="chip">Responsive CSS</span>
+            <span class="chip">Git Team Workflows</span>
+          </div>
+          <div style="margin-top:16px;">
+            <button class="btn btn-sm" type="button" id="openResumeFromCert">Preview Full Credentials →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 / WORK HISTORY -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="tag mono">05 / Work History</div>
+      <h2>My <em>Experience</em></h2>
+
+      <article class="card interactive reveal">
+        <div class="exp-head">
+          <span class="exp-date mono">Jun 2026 – Dec 2026</span>
+          <span class="status-badge mono">Completed</span>
+        </div>
+        <h3>🏢 Fullstack Developer Trainee</h3>
+        <p><b>R Tech Software Solutions</b></p>
+        <p>
+          Completed an intensive 6-month fullstack development training program. Designed and built
+          complete web applications from scratch with React frontends, Flask REST APIs, and PostgreSQL
+          databases. Worked in teams using Git workflows, code reviews, and agile sprints to deliver
+          production-ready features.
+        </p>
+        <div class="chips">
+          <span class="chip">Python</span>
+          <span class="chip">React 18</span>
+          <span class="chip">Flask REST APIs</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Git &amp; Agile</span>
+          <span class="chip">Code Reviews</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 06 / ACADEMIC PATH -->
+  <section id="education">
+    <div class="wrap">
+      <div class="tag mono">06 / Academic Path</div>
+      <h2>My <em>Education</em></h2>
+
+      <div class="grid g2-even reveal">
+        <article class="card interactive edu-card">
+          <div>
+            <div class="edu-top">
+              <span class="exp-date mono">2020 – 2023</span>
+              <span class="status-badge mono">Completed</span>
+            </div>
+            <h3>🎓 BCA (Computer Application)</h3>
+            <p>Sri Krishna Arts and Science College</p>
+          </div>
+        </article>
+
+        <article class="card interactive edu-card">
+          <div>
+            <div class="edu-top">
+              <span class="exp-date mono">2023 – 2025</span>
+              <span class="status-badge mono">Completed</span>
+            </div>
+            <h3>🎓 MCA (Computer Application)</h3>
+            <p>Alagappa University</p>
+          </div>
+        </article>
+
+        <article class="card interactive edu-card">
+          <div>
+            <div class="edu-top">
+              <span class="exp-date mono">Jun – Dec 2026</span>
+              <span class="status-badge gold mono">Certified</span>
+            </div>
+            <h3>💻 Fullstack Developer Training</h3>
+            <p>R Tech Software Solutions. Intensive 6-month program covering React, Flask REST APIs, SQL &amp; PostgreSQL.</p>
+          </div>
+        </article>
+
+        <article class="card interactive edu-card">
+          <div>
+            <div class="edu-top">
+              <span class="exp-date mono">2026 – Present</span>
+              <span class="status-badge mono">Active</span>
+            </div>
+            <h3>📚 Continuous Learning</h3>
+            <p>Online courses, documentation and personal project builds.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Kept Faithful to Original Design) -->
+  <section id="contact">
+    <div class="wrap contact-wrap reveal">
+      <div class="tag mono" style="justify-content:center;">Contact</div>
+      <h2>Let’s Build <em>Together</em></h2>
+      <p class="lead">
+        I’m open to freelance projects, full-time roles, and interesting collaborations. Drop me a
+        message and I’ll get back to you within 24 hours.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <a class="contact-link" href="mailto:hariramayyasamy@gmail.com">
+            <span class="contact-ico" aria-hidden="true">📧</span>
+            <span class="contact-text">
+              <small>Email</small>
+              <strong>hariramayyasamy@gmail.com</strong>
+            </span>
+          </a>
+          <button class="copy-btn mono" type="button" data-copy="hariramayyasamy@gmail.com">Copy</button>
+        </div>
+
+        <div class="contact-card">
+          <a class="contact-link" href="tel:+919360869662">
+            <span class="contact-ico" aria-hidden="true">📞</span>
+            <span class="contact-text">
+              <small>Phone</small>
+              <strong>+91-9360869662</strong>
+            </span>
+          </a>
+          <button class="copy-btn mono" type="button" data-copy="+919360869662">Copy</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <span>© 2026, Designed and developed by Hari Ram</span>
+      <div class="footer-links">
+        <a href="https://github.com/hariramayyasamy-source" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hari-ram-k-a-86857a1b6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to Top ↑</a>
+        <button type="button" id="footerResumeBtn">Resume</button>
+        <button type="button" data-open-ai="chat">Ask AI</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating AI Button -->
+  <button class="ai-fab" type="button" id="aiFab" aria-label="Open Hari AI Portfolio Assistant">
+    <span class="ai-fab-ico" aria-hidden="true">✨</span>
+    <span class="ai-fab-label">Ask Hari AI</span>
+  </button>
+
+  <!-- AI Assistant Drawer -->
+  <aside class="ai-drawer" id="aiDrawer" aria-label="Hari AI Portfolio Assistant">
+    <div class="ai-header">
+      <div class="ai-title">
+        <div class="ai-avatar">✨</div>
+        <div>
+          <strong>Hari AI Assistant</strong>
+          <small class="mono">Portfolio Intelligence · Live</small>
+        </div>
+      </div>
+      <button class="icon-close" type="button" id="closeAiBtn" aria-label="Close AI assistant">✕</button>
+    </div>
+
+    <div class="ai-tabs">
+      <button class="ai-tab active" type="button" data-ai-tab="chat">💬 AI Chat</button>
+      <button class="ai-tab" type="button" data-ai-tab="match">🎯 Role Match</button>
+    </div>
+
+    <div class="ai-panel active" id="aiPanelChat">
+      <div class="ai-messages" id="aiMessages">
+        <div class="msg bot">
+          Hi! I’m Hari’s AI Portfolio Assistant. Ask me about his <strong>Python/Flask</strong> or <strong>MERN</strong> projects, impact metrics, education, or availability—or pick a quick prompt below.
+          <div class="msg-actions">
+            <button class="msg-act" type="button" data-jump="#projects">View Projects</button>
+            <button class="msg-act" type="button" data-open-resume="1">Open Resume</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-prompts">
+        <button class="prompt-chip" type="button" data-prompt="Summarize Hari's tech stack">Tech stack</button>
+        <button class="prompt-chip" type="button" data-prompt="Tell me about EquipNet India and its impact">EquipNet impact</button>
+        <button class="prompt-chip" type="button" data-prompt="Tell me about LeaveFlow">LeaveFlow</button>
+        <button class="prompt-chip" type="button" data-prompt="What is Hari's education and training?">Education</button>
+        <button class="prompt-chip" type="button" data-prompt="Give a 30s recruiter pitch for Hari">30s Pitch</button>
+      </div>
+
+      <form class="ai-input-row" id="aiChatForm">
+        <input type="text" id="aiInput" placeholder="Ask about Hari's skills, projects, contact..." autocomplete="off">
+        <button class="ai-send" type="submit">Send</button>
+      </form>
+    </div>
+
+    <div class="ai-panel" id="aiPanelMatch">
+      <div class="matcher-body">
+        <p style="margin:0; font-size:13px; color:var(--muted);">
+          Paste a job description or pick a preset role to run an instant AI skill match against Hari’s stack.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:6px;">
+          <button class="prompt-chip" type="button" data-jd-preset="python">Python + Flask Fullstack</button>
+          <button class="prompt-chip" type="button" data-jd-preset="mern">MERN Stack Developer</button>
+          <button class="prompt-chip" type="button" data-jd-preset="react">React Frontend Developer</button>
+        </div>
+        <textarea id="jdInput" placeholder="Paste job requirements (e.g., React.js, Python, Flask, PostgreSQL, REST API, Git)..."></textarea>
+        <button class="btn btn-sm p" type="button" id="runMatchBtn">Analyze Skill Match ✨</button>
+        <div class="match-result" id="matchResult" style="display:none;"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Project Live Demo / Details Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+      <div class="modal-head">
+        <h3 id="projectModalTitle">Project Preview</h3>
+        <button class="icon-close" type="button" data-close-modal="projectModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="projectModalBody"></div>
+      <div class="modal-foot" id="projectModalFoot"></div>
+    </div>
+  </div>
+
+  <!-- Live Resume Modal -->
+  <div class="modal-backdrop" id="resumeModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="modal-head">
+        <h3 id="resumeModalTitle">Hari Ram — Resume Preview</h3>
+        <button class="icon-close" type="button" data-close-modal="resumeModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="resume-sheet">
+          <h4>Hari Ram</h4>
+          <div class="r-sub">Full Stack Web Developer (Python &amp; Flask · MERN Stack)</div>
+          <div class="r-meta">
+            📧 hariramayyasamy@gmail.com &nbsp;|&nbsp; 📞 +91-9360869662 &nbsp;|&nbsp;
+            <a href="https://github.com/hariramayyasamy-source" target="_blank" rel="noopener noreferrer" style="color:#0f766e; text-decoration:underline;">github.com/hariramayyasamy-source</a> &nbsp;|&nbsp;
+            <a href="https://www.linkedin.com/in/hari-ram-k-a-86857a1b6" target="_blank" rel="noopener noreferrer" style="color:#0f766e; text-decoration:underline;">LinkedIn</a>
+          </div>
+
+          <h5>Summary</h5>
+          <p style="margin:0 0 8px;">
+            Full Stack Web Developer with hands-on experience building end-to-end applications using React.js, Python, Flask, Node.js, Express.js, PostgreSQL, and MongoDB. Focused on maintainable code, REST API integration, role-based authentication, and responsive UI design.
+          </p>
+
+          <h5>Technical Skills</h5>
+          <p style="margin:0 0 8px;">
+            <strong>Frontend:</strong> React.js, JavaScript (ES6+), HTML5, CSS3, Vite<br>
+            <strong>Backend:</strong> Python, Flask, Node.js, Express.js, REST APIs<br>
+            <strong>Databases &amp; Tools:</strong> PostgreSQL, MongoDB, SQL, Git, GitHub, Postman
+          </p>
+
+          <h5>Selected Projects</h5>
+          <ul>
+            <li><strong>EquipNet India:</strong> Built equipment management platform with Flask API &amp; PostgreSQL handling 500+ daily CRUD operations; boosted React UI rendering speed by 20% and reduced dispatch latency via indexed SQL queries.</li>
+            <li><strong>LeaveFlow:</strong> Built leave management app with React, Node.js, Express.js &amp; PostgreSQL featuring role-based auth (employees/managers), balance tracking, cancellation, and approval workflows with comments.</li>
+            <li><strong>Weather-Report:</strong> Built responsive React &amp; Flask weather dashboard with secure API key proxy, OpenWeatherMap async streams, 100% mobile responsiveness, and error boundaries.</li>
+          </ul>
+
+          <h5>Experience &amp; Training</h5>
+          <ul>
+            <li><strong>Fullstack Developer Trainee — R Tech Software Solutions</strong> (Jun 2026 – Dec 2026): Built React frontends, Flask REST APIs, and PostgreSQL databases in agile teams with Git workflows and code reviews.</li>
+          </ul>
+
+          <h5>Education &amp; Certification</h5>
+          <ul>
+            <li><strong>MCA (Computer Application)</strong> — Alagappa University (2023 – 2025)</li>
+            <li><strong>BCA (Computer Application)</strong> — Sri Krishna Arts and Science College (2020 – 2023)</li>
+            <li><strong>Certificate in Full Stack Development</strong> — R Tech Software Solutions (2026)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <a class="btn btn-sm" href="mailto:hariramayyasamy@gmail.com?subject=Opportunity%20for%20Hari%20Ram">Email Hari</a>
+        <button class="btn btn-sm p" type="button" id="printResumeBtn">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Social Profile Redirect / Config Modal -->
+  <div class="modal-backdrop" id="socialModal" aria-hidden="true">
+    <div class="modal" style="width:min(480px, 100%);" role="dialog" aria-modal="true" aria-labelledby="socialModalTitle">
+      <div class="modal-head">
+        <h3 id="socialModalTitle">Connect with Hari Ram</h3>
+        <button class="icon-close" type="button" data-close-modal="socialModal" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="socialModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
