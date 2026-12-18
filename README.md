@@ -3,7 +3,7 @@
 Personal portfolio website for **Hari Ram**, showcasing end-to-end projects built with **React.js**, **Python & Flask**, the **MERN stack**, **PostgreSQL**, and **MongoDB**.
 
 ## Live Deployments
-- **Vercel (Primary):** https://hari-portfolio-chi-seven.vercel.app/
+- **Vercel (Primary):** https://hariram-dev.vercel.app/
 - **GitHub Pages:** https://hariramayyasamy-source.github.io/hari-portfolio/
 
 ## Features
