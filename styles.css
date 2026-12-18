@@ -1495,28 +1495,72 @@ footer .wrap {
   }
 }
 
-/* Print Resume cleanly */
+/* Print Resume cleanly onto a single page */
+@page {
+  size: A4;
+  margin: 10mm 12mm;
+}
+
 @media print {
-  body * {
-    visibility: hidden;
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
   }
-  #resumeModal,
-  #resumeModal * {
-    visibility: visible;
+
+  body > *:not(#resumeModal) {
+    display: none !important;
   }
+
   #resumeModal {
-    position: static;
-    background: #fff;
-    padding: 0;
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
   }
+
   #resumeModal .modal {
-    box-shadow: none;
-    border: 0;
-    max-height: none;
-    width: 100%;
+    box-shadow: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    max-height: none !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    overflow: visible !important;
   }
+
   #resumeModal .modal-head,
   #resumeModal .modal-foot {
-    display: none;
+    display: none !important;
+  }
+
+  #resumeModal .modal-body {
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  .resume-sheet {
+    padding: 0 !important;
+    border-radius: 0 !important;
+    font-size: 11.5px !important;
+    line-height: 1.42 !important;
+  }
+
+  .resume-sheet h4 {
+    font-size: 21px !important;
+  }
+
+  .resume-sheet h5 {
+    margin: 10px 0 4px !important;
+  }
+
+  .resume-sheet ul {
+    margin: 2px 0 6px !important;
   }
 }

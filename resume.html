@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hari Ram — Full Stack Web Developer Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 10mm 12mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f1f5f9;
+      color: #0f172a;
+      font: 11.5px/1.44 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 14px auto 0;
+      padding: 0 4px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      font: 600 12.5px/1 system-ui, sans-serif;
+      padding: 9px 15px;
+      border-radius: 999px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+    }
+
+    .toolbar .primary {
+      background: #0f766e;
+      border-color: #0f766e;
+      color: #ffffff;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      max-height: 297mm;
+      margin: 12px auto 24px;
+      background: #ffffff;
+      padding: 13mm 15mm;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.1);
+      overflow: hidden;
+    }
+
+    header {
+      border-bottom: 2px solid #0f766e;
+      padding-bottom: 9px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+      color: #0b111a;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      font-weight: 700;
+      color: #0f766e;
+      margin: 2px 0 6px;
+    }
+
+    .contact-line {
+      font-size: 11px;
+      color: #334155;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .contact-line a {
+      color: #0f766e;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0 0 5px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #0f766e;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 2px;
+    }
+
+    p {
+      margin: 0;
+      color: #1e293b;
+    }
+
+    .skills-grid {
+      display: grid;
+      gap: 3px;
+    }
+
+    .entry {
+      margin-bottom: 7px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .entry-meta {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #475569;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 10.5px;
+      color: #0f766e;
+      margin-bottom: 2px;
+    }
+
+    .entry-sub a {
+      color: #0f766e;
+      text-decoration: none;
+    }
+
+    ul {
+      margin: 2px 0 0;
+      padding-left: 16px;
+    }
+
+    li {
+      margin-bottom: 2px;
+      color: #1e293b;
+    }
+
+    .edu-grid {
+      display: grid;
+      gap: 4px;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .page {
+        width: 100%;
+        min-height: 0;
+        max-height: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to Portfolio</a>
+    <a href="assets/Hari-Ram-Resume.pdf" download="Hari-Ram-Resume.pdf">Download PDF</a>
+    <button type="button" class="primary" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Hari Ram</h1>
+      <div class="subtitle">Full Stack Web Developer &nbsp;·&nbsp; Python &amp; Flask &nbsp;·&nbsp; MERN Stack</div>
+      <div class="contact-line">
+        <span>Email: <a href="mailto:hariramayyasamy@gmail.com">hariramayyasamy@gmail.com</a></span>
+        <span>•</span>
+        <span>Phone: +91-9360869662</span>
+        <span>•</span>
+        <span>Portfolio: <a href="https://hariram-dev.vercel.app/">hariram-dev.vercel.app</a></span>
+        <span>•</span>
+        <span>GitHub: <a href="https://github.com/hariramayyasamy-source">github.com/hariramayyasamy-source</a></span>
+        <span>•</span>
+        <span>LinkedIn: <a href="https://www.linkedin.com/in/hari-ram-k-a-86857a1b6">linkedin.com/in/hari-ram-k-a-86857a1b6</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Full Stack Web Developer specializing in Python-based web services (Flask, PostgreSQL) and the MERN stack
+        (MongoDB, Express.js, React.js, Node.js). Experienced in designing responsive React user interfaces, secure REST
+        APIs, role-based authentication, and indexed relational schemas for data-driven web applications.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <p><strong>Frontend:</strong> React.js, JavaScript (ES6+), HTML5, CSS3, Responsive Media Queries, Vite</p>
+        <p><strong>Backend &amp; APIs:</strong> Python, Flask, Node.js, Express.js, REST API Design, JWT Role-Based Auth</p>
+        <p><strong>Databases &amp; Tools:</strong> PostgreSQL, MongoDB, SQL Query Indexing, Git, GitHub, Postman</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span>EquipNet India — Equipment Management Platform</span>
+          <span class="entry-meta">React.js · Flask · PostgreSQL · SQL Indexing</span>
+        </div>
+        <div class="entry-sub">
+          Live: <a href="https://hari-equipnet-india.vercel.app/">hari-equipnet-india.vercel.app</a> &nbsp;|&nbsp;
+          Repo: <a href="https://github.com/hariramayyasamy-source/equipnet-india">github.com/hariramayyasamy-source/equipnet-india</a>
+        </div>
+        <ul>
+          <li>Built a full-stack equipment operations platform with Flask REST APIs and PostgreSQL handling 500+ daily CRUD operations.</li>
+          <li>Optimized React state management (+20% UI rendering speed) and added indexed SQL queries to cut dispatch lookup latency.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span>LeaveFlow — Role-Based Leave Management System</span>
+          <span class="entry-meta">React.js · Node.js · Express.js · PostgreSQL</span>
+        </div>
+        <div class="entry-sub">
+          Live: <a href="https://hari-leaveflow.vercel.app/">hari-leaveflow.vercel.app</a> &nbsp;|&nbsp;
+          Repo: <a href="https://github.com/hariramayyasamy-source/leaveflow">github.com/hariramayyasamy-source/leaveflow</a>
+        </div>
+        <ul>
+          <li>Implemented JWT role-based authentication separating Employee self-service and Manager approval workflows.</li>
+          <li>Built category-wise leave balance tracking, request cancellation, and transactional approve/reject workflows with audit comments.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span>Weather-Report — Responsive Weather Dashboard</span>
+          <span class="entry-meta">React.js · Flask · JavaScript · HTML5 · CSS3</span>
+        </div>
+        <div class="entry-sub">
+          Live: <a href="https://hari-weather-report.vercel.app/">hari-weather-report.vercel.app</a> &nbsp;|&nbsp;
+          Repo: <a href="https://github.com/hariramayyasamy-source/weather-report">github.com/hariramayyasamy-source/weather-report</a>
+        </div>
+        <ul>
+          <li>Created a Flask backend proxy to keep OpenWeatherMap API keys secure while streaming async weather and forecast data.</li>
+          <li>Achieved 100% mobile responsiveness via CSS media queries and added React Error Boundaries for resilient fault handling.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Training</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span>Fullstack Developer Trainee — R Tech Software Solutions</span>
+          <span class="entry-meta">Jun 2026 – Dec 2026</span>
+        </div>
+        <ul>
+          <li>Completed an intensive 6-month fullstack program building React 18 frontends, Flask REST APIs, and PostgreSQL databases.</li>
+          <li>Collaborated in agile sprints using Git branching workflows, peer code reviews, and Postman API verification.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Certification</h2>
+      <div class="edu-grid">
+        <div class="edu-row">
+          <span><strong>MCA (Master of Computer Applications)</strong> — Alagappa University</span>
+          <span class="entry-meta">2023 – 2025</span>
+        </div>
+        <div class="edu-row">
+          <span><strong>BCA (Bachelor of Computer Applications)</strong> — Sri Krishna Arts and Science College</span>
+          <span class="entry-meta">2019 – 2022</span>
+        </div>
+        <div class="edu-row">
+          <span><strong>Certificate in Full Stack Development</strong> — R Tech Software Solutions</span>
+          <span class="entry-meta">2026</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
