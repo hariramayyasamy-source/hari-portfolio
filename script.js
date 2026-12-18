@@ -724,7 +724,7 @@ function buildAiResponse(query) {
       html:
         `<strong>Education &amp; Credentials:</strong><br>` +
         `• <strong>MCA (Computer Application)</strong> — Alagappa University (2023–2025)<br>` +
-        `• <strong>BCA (Computer Application)</strong> — Sri Krishna Arts &amp; Science College (2020–2023)<br>` +
+        `• <strong>BCA (Computer Application)</strong> — Sri Krishna Arts &amp; Science College (2019–2022)<br>` +
         `• <strong>Fullstack Developer Trainee &amp; Certificate</strong> — R Tech Software Solutions (Jun–Dec 2026).`,
       actions: [
         { label: "View Education", type: "jump", target: "#education" },
