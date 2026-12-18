@@ -10,15 +10,15 @@ const PROFILE_LINKS = {
   projects: {
     equipnet: {
       repo: "https://github.com/hariramayyasamy-source/equipnet-india",
-      live: "https://hariramayyasamy-source.github.io/equipnet-india/"
+      live: "https://hari-equipnet-india.vercel.app/"
     },
     leaveflow: {
       repo: "https://github.com/hariramayyasamy-source/leaveflow",
-      live: "https://hariramayyasamy-source.github.io/leaveflow/"
+      live: "https://hari-leaveflow.vercel.app/"
     },
     weather: {
       repo: "https://github.com/hariramayyasamy-source/weather-report",
-      live: "https://hariramayyasamy-source.github.io/weather-report/"
+      live: "https://hari-weather-report.vercel.app/"
     }
   }
 };
